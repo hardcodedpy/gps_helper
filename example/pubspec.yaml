@@ -16,7 +16,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
+  google_maps_flutter: ^2.10.0
   gps_helper:
     # When depending on this package from a real application you should use:
     #   gps_helper: ^x.y.z
